@@ -139,6 +139,7 @@ const lista = [
   {
     id: 'kamuflaza-podocnjaka',
     name: 'Kamuflaža podočnjaka',
+    time: '60 – 90 min',
     rezultati: [],
     desc: 'Tonsko ujednačavanje regije oko očiju, za svežiji i odmorniji pogled.',
     // Tekst vlasnice (sređen pravopis i raspored, bez cene).
@@ -173,13 +174,50 @@ const lista = [
   {
     id: 'kamuflaza-strija-oziljaka',
     name: 'Kamuflaža strija i ožiljaka',
+    time: '30 – 180 min', // procena: zavisi od regije; vlasnica treba da potvrdi
     rezultati: [],
-    desc: 'Tonsko usklađivanje strija i ožiljaka sa okolnom kožom, pažljivo i u vašem tempu.',
-    about: 'Kamuflažom se boja strija i ožiljaka približava tonu okolne kože, tako da postaju znatno manje uočljivi. Nijansu biramo zajedno, prema vašem tenu. Radi se na zaraslim ožiljcima i strijama, a pre početka procenjujemo da li je koža spremna za tretman. Strije i ožiljci se na ovaj način ne uklanjaju, već vizuelno prikrivaju, a rezultat se razlikuje od osobe do osobe.',
+    desc: 'Tonsko usklađivanje strija i ožiljaka sa bojom vaše kože, na licu i telu.',
+    // Radni tekst po smernicama vlasnice. PRE OBJAVE: potvrditi „u potpunosti” i raspon trajanja.
+    about: [
+      'Kamuflaža je tretman kojim se u strije i ožiljke unosi pigment, kako bi se njihova svetlija boja uskladila sa okolnom kožom.',
+      'Nijansa se priprema posebno za vas, tako da se pigment u potpunosti izjednači sa bojom vaše kože. Cilj je prirodan izgled, bez vidljivih granica.',
+    ],
+    odeljci: [
+      {
+        naslov: 'Sve regije lica i tela',
+        tekst: [
+          'Kamuflažu radimo na svim regijama, i na licu i na telu: na primer na stomaku, butinama, kukovima, grudima, rukama, nogama ili leđima.',
+          'Trajanje tretmana nije fiksno. Zavisi od regije, veličine površine i broja strija ili ožiljaka, pa tačnije vreme dobijate na pregledu.',
+        ],
+      },
+      {
+        naslov: 'Koža i sunce',
+        tekst: [
+          'I posle kamuflaže vaša koža ostaje živa i prirodna. Melanin je i dalje prisutan, pa koža na tom mestu tamni kada je izložite suncu.',
+          'Kada pocrnite, strije su mnogo manje vidljive nego pre kamuflaže.',
+          'Dok se koža posle tretmana potpuno ne oporavi, to mesto treba čuvati od sunca.',
+        ],
+      },
+      {
+        naslov: 'Kada je prvo potrebno lečenje',
+        tekst: [
+          'Kod atrofičnih strija i udubljenih ožiljaka koža često prvo mora da se izravna sa zdravom kožom, pa se tek onda radi kamuflaža. To nije potrebno u svakom slučaju.',
+        ],
+      },
+      {
+        naslov: 'Pregled i savet pre tretmana',
+        istaknuto: true,
+        tekst: [
+          'Pre tretmana obavezan je pregled. Tada procenjujemo stanje kože, vrstu i starost strija i ožiljaka i da li su spremni za kamuflažu.',
+          'Dobićete savet koji pristup je za vas najbolji, šta realno možete da očekujete i kako da negujete kožu posle tretmana.',
+        ],
+      },
+    ],
   },
   {
     id: 'lecenje-strija-oziljaka',
     name: 'Lečenje strija i ožiljaka',
+    time: '30 – 100 min',
     rezultati: [],
     desc: 'Nega koja radi na teksturi i izgledu strija i ožiljaka.',
     // Tekst vlasnice. PRE OBJAVE: potvrditi da salon sme da navodi „dermatološke” tretmane.
@@ -193,12 +231,26 @@ const lista = [
         tekst: ['Za dublje promene i izražene ožiljke kreme najčešće nisu dovoljne, pa se koriste procedure koje pokreću stvaranje novog kolagena i elastina u dermisu.'],
       },
       {
-        naslov: 'Prvo lečenje, pa kolorizacija',
+        naslov: 'Atrofične strije: prvo lečenje, pa kolorizacija',
+        tekst: [
+          'Atrofične strije su one kod kojih je koža istanjena i blago udubljena u odnosu na okolinu. Da bi kolorizacija kod njih bila uspešna, a strija što manje vidljiva, to mesto prvo mora da se izravna sa zdravom kožom.',
+          'Zato kod ovakvih strija krećemo od lečenja: podstičemo obnovu tkiva, kako bi površina postala glatkija, čvršća i ujednačenija. Tek kada se koža obnovi, radimo kolorizaciju i nijansu usklađujemo sa vašim tenom.',
+          'Ovaj redosled nije neophodan za svaku striju. Šta je potrebno baš vašoj koži, utvrđujemo na pregledu.',
+        ],
+      },
+      {
+        naslov: 'Trajni rezultati',
+        tekst: [
+          'Lečenje daje trajne rezultate kada se koža obnovi. Novostvoreni kolagen i elastin postaju deo vašeg tkiva, pa postignuto poboljšanje ostaje.',
+          'Obnova je postepen proces i svaka koža ima svoj tempo, zato su za vidljiv rezultat potrebni vreme i strpljenje.',
+        ],
+      },
+      {
+        naslov: 'Pregled i savet pre tretmana',
         istaknuto: true,
         tekst: [
-          'Da bi kolorizacija bila uspešna, a strija ili ožiljak što manje vidljivi, to mesto prvo mora da se izravna sa okolnom, zdravom kožom.',
-          'Zato krećemo od lečenja: podstičemo obnovu tkiva, kako bi površina postala glatkija, čvršća i ujednačenija.',
-          'Tek kada je koža izlečena i pripremljena, radimo kolorizaciju i nijansu pažljivo usklađujemo sa vašim tenom. Boja se tada ravnomernije prima i prirodno stapa sa okolinom, pa ovakav redosled daje trajne, izuzetne rezultate.',
+          'Pre tretmana obavezan je pregled. Tada procenjujemo vrstu, starost i dubinu strija i ožiljaka, kao i stanje vaše kože.',
+          'Dobićete savet koji pristup je za vas najbolji, šta realno možete da očekujete i kako da se pripremite i negujete kožu posle tretmana. Slobodno nas pitajte sve što vas zanima.',
         ],
       },
     ],
