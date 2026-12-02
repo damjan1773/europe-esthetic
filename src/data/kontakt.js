@@ -15,5 +15,6 @@ export const adresa = {
 }
 
 export const radnoVreme = [
-  { dani: 'Utorak – subota', vreme: '11 – 20h' },
+  { dani: 'Utorak – subota', vreme: '11:00 – 20:00' },
+  { dani: 'Nedelja i ponedeljak', vreme: 'Neradni dani' },
 ]

@@ -36,6 +36,12 @@ export const Star = (p) => (
     <path fill="currentColor" d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" />
   </Svg>
 )
+// Odsjaj (prazna četvorokraka zvezdica) – ukras uz tretmane
+export const Sparkle = (p) => (
+  <Svg strokeWidth={1.3} {...p}>
+    <path d="M12 3c.8 4.600 4.400 8.200 9 9-4.600.8-8.200 4.400-9 9-.8-4.600-4.400-8.200-9-9 4.600-.8 8.200-4.400 9-9z" />
+  </Svg>
+)
 export const Instagram = (p) => (
   <Svg {...p}>
     <rect x="4" y="4" width="16" height="16" rx="5" />

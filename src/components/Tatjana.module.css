@@ -96,3 +96,19 @@
   font-style: italic;
   color: var(--c-zlatna-bleda);
 }
+
+/* --- Tim --- */
+
+.team {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 24px 4px 0;
+  border-top: 1px solid rgba(227, 198, 142, 0.22);
+}
+
+.teamPhoto {
+  aspect-ratio: 3 / 2; /* odnos stranica fotografije, da se vide sve tri */
+  border-radius: 20px;
+}

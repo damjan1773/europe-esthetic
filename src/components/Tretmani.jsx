@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import Reveal, { MARGINA } from './Reveal.jsx'
 import SectionLabel from './SectionLabel.jsx'
-import { ArrowUpRight } from './Icons.jsx'
+import { ArrowUpRight, Sparkle } from './Icons.jsx'
 import { tretmani } from '../data/tretmani.js'
 import { izBlura } from './Hero.jsx'
 import styles from './Tretmani.module.css'
@@ -23,7 +23,7 @@ export default function Tretmani() {
         </p>
       </Reveal>
 
-      <motion.ol
+      <motion.ul
         className={styles.list}
         variants={lista}
         initial="hidden"
@@ -34,7 +34,9 @@ export default function Tretmani() {
           <motion.li key={t.id} variants={stavka}>
             {/* Ceo red otvara stranicu tretmana */}
             <a href={`#tretman/${t.id}`} className={`${styles.item} tap`}>
-              <span className={styles.num} aria-hidden="true">{t.num}</span>
+              <span className={styles.mark}>
+                <Sparkle size={22} />
+              </span>
               <span className={styles.name}>{t.name}</span>
               <span className={styles.arrow}>
                 <ArrowUpRight size={17} />
@@ -42,7 +44,7 @@ export default function Tretmani() {
             </a>
           </motion.li>
         ))}
-      </motion.ol>
+      </motion.ul>
     </section>
   )
 }

@@ -51,13 +51,12 @@
   text-decoration: none;
 }
 
-.num {
-  width: 20px;
+/* Diskretan zlatni odsjaj ispred naziva */
+.mark {
+  width: 22px;
   flex-shrink: 0;
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-style: italic;
-  color: var(--c-zlatna-tamna);
+  display: flex;
+  color: var(--c-zlatna);
 }
 
 .name {

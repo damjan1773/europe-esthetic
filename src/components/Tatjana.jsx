@@ -39,6 +39,17 @@ export default function Tatjana() {
         </p>
         <span className={styles.signature}>— Tatjana</span>
       </Reveal>
+
+      {/* Tim: namerno mirnije od portreta iznad (manja slika, bez oznake i velikog naslova) */}
+      <Reveal as="figure" className={styles.team}>
+        <Photo
+          src="/images/tim.jpg"
+          className={styles.teamPhoto}
+          alt="Tim salona Europe Esthetic: tri žene u belim sakoima"
+          label="FOTO · TIM"
+        />
+        <figcaption className={styles.signature}>— Naš tim</figcaption>
+      </Reveal>
     </section>
   )
 }

@@ -1,4 +1,4 @@
-// Lista tretmana, redom kojim se prikazuju (brojevi 01, 02, ... prate redosled).
+// Lista tretmana, redom kojim se prikazuju.
 // PLACEHOLDER: trajanje ("XX min") – zameniti pravim kada ga vlasnica dostavi (polje `time`).
 // Cene se ne prikazuju na stranicama tretmana; kasnije dolazi poseban cenovnik.
 // `desc` je kratak opis na vrhu stranice tretmana, a `about` tekst u delu "O tretmanu".
@@ -257,11 +257,7 @@ const lista = [
   },
 ]
 
-export const tretmani = lista.map((t, i) => ({
-  time: TIME,
-  ...t,
-  num: String(i + 1).padStart(2, '0'),
-}))
+export const tretmani = lista.map((t) => ({ time: TIME, ...t }))
 
 export function nadjiTretman(id) {
   return tretmani.find((t) => t.id === id) ?? null
