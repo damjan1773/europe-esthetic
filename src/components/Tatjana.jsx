@@ -13,11 +13,11 @@ export default function Tatjana() {
 
       <Reveal className={styles.media}>
         <Photo
-          src="/images/tatjana.jpg"
+          src="/images/tatjana-v2.jpg"
           imgClassName={styles.photoImg}
           className={styles.photo}
           labelClassName={styles.photoLabel}
-          alt="Kozmetolog Tatjana Petrović u belom mantilu, u tretman sali salona"
+          alt="Portret kozmetologa Tatjane Petrović u belom sakou"
           label="FOTO · TATJANA U SALONU"
         />
         <motion.div

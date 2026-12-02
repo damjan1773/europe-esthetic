@@ -33,67 +33,43 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-}
-
-.cat {
-  border-radius: 26px;
-  overflow: hidden;
-  background: var(--c-kartica);
-  border: 1px solid var(--c-linija);
-}
-
-.cat.open {
-  background: var(--c-kartica-otvorena);
-}
-
-.catHeading {
   margin: 0;
-  font: inherit;
+  padding: 0;
+  list-style: none;
 }
 
-.toggle {
-  width: 100%;
+.item {
   min-height: 84px;
   display: flex;
   align-items: center;
   gap: 14px;
   padding: 16px 16px 16px 20px;
-  background: transparent;
-  border: 0;
   border-radius: 26px;
-  text-align: left;
-  cursor: pointer;
+  background: var(--c-kartica);
+  border: 1px solid var(--c-linija);
   color: var(--c-espresso);
+  text-decoration: none;
 }
 
 .num {
   width: 20px;
+  flex-shrink: 0;
   font-family: var(--font-serif);
   font-size: 16px;
   font-style: italic;
   color: var(--c-zlatna-tamna);
 }
 
-.catText {
+.name {
   flex-grow: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.catName {
   font-family: var(--font-serif);
-  font-size: 27px;
+  font-size: 24px;
   font-weight: 500;
-  line-height: 1.1;
+  line-height: 1.15;
+  text-wrap: balance;
 }
 
-.count {
-  font-size: 13px;
-  color: var(--c-prigusen);
-}
-
-.chevron {
+.arrow {
   width: 44px;
   height: 44px;
   flex-shrink: 0;
@@ -102,83 +78,4 @@
   justify-content: center;
   border-radius: 999px;
   background: var(--c-chevron);
-  color: var(--c-espresso);
-  transform: rotate(0deg);
-  transition: transform 0.3s ease;
-}
-
-.open .chevron {
-  background: var(--c-tamna);
-  color: var(--c-svetli-tekst);
-  transform: rotate(180deg);
-}
-
-/* Spoljni sloj animira visinu, zato bez paddinga; padding je na unutrašnjem */
-.panelClip {
-  overflow: hidden;
-}
-
-.panel {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding: 0 10px 10px;
-}
-
-.item {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 16px 16px 14px;
-  border-radius: 20px;
-  background: var(--c-kartica);
-  border: 1px solid var(--c-linija-kartica);
-}
-
-.itemName {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.3;
-}
-
-.itemDesc {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.55;
-  color: var(--c-telo);
-}
-
-.meta {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding-top: 2px;
-}
-
-.chip {
-  height: 30px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0 12px;
-  border-radius: 999px;
-  background: var(--c-chip);
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--c-braon);
-  white-space: nowrap;
-}
-
-.book {
-  margin-left: auto;
-  height: 44px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0 4px 0 10px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--c-zlatna-tamna);
-  text-decoration: none;
 }

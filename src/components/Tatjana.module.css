@@ -14,7 +14,8 @@
 
 .media {
   position: relative;
-  height: 392px;
+  /* Odnos stranica fotografije, da se vidi cela (frizura i sat) */
+  aspect-ratio: 941 / 1327;
   border-radius: 28px;
   overflow: hidden;
 }
@@ -27,10 +28,9 @@
     linear-gradient(170deg, #B1AAA3 0%, #888079 55%, #605852 100%);
 }
 
-/* Uspravna fotografija: seče se po visini, a kadar je podignut da lice ostane u gornjem delu,
-   dok oznaka „25 godina iskustva” dole levo pada preko mantila */
+/* Oznaka „25 godina iskustva” dole levo pada preko rukava sakoa */
 .photoImg {
-  object-position: 50% 28%;
+  object-position: 50% 50%;
 }
 
 .photoLabel {

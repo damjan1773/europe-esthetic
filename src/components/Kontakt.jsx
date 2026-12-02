@@ -76,8 +76,7 @@ export default function Kontakt() {
         </div>
       </Reveal>
 
-      {/* PLACEHOLDER: radno vreme – src/data/kontakt.js */}
-      <Reveal className={styles.hours} data-placeholder="radno-vreme">
+      <Reveal className={styles.hours}>
         <div className={styles.hoursHead}>
           <Clock size={18} strokeWidth={1.7} className={styles.hoursIcon} />
           <h3 className={styles.hoursTitle}>RADNO VREME</h3>

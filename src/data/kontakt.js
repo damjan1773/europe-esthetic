@@ -14,9 +14,6 @@ export const adresa = {
   mapa: 'https://maps.google.com/?q=Jurija+Gagarina+30G+Novi+Beograd',
 }
 
-// PLACEHOLDER: radno vreme.
 export const radnoVreme = [
-  { dani: 'Ponedeljak – petak', vreme: '[00 – 00h]' },
-  { dani: 'Subota', vreme: '[00 – 00h]' },
-  { dani: 'Nedelja', vreme: '[zatvoreno]' },
+  { dani: 'Utorak – subota', vreme: '11 – 20h' },
 ]

@@ -30,7 +30,7 @@ function useTrenutnaSekcija() {
 
 const STAVKE = [
   { id: 'tretmani', label: 'Tretmani' },
-  { id: 'rezultati', label: 'Rezultati' },
+  // { id: 'rezultati', label: 'Rezultati' }, // vratiti zajedno sa sekcijom <Rezultati /> u App.jsx
   { id: 'kontakt', label: 'Zakaži', zakazi: true },
 ]
 

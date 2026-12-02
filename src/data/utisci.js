@@ -5,9 +5,9 @@
 export const utisci = [
   {
     id: 1,
-    text: 'Posle tri tretmana derma penom koža mi je vidno ujednačenija, a sitni ožiljci od akni skoro da se ne primećuju. Tatjana sve objasni unapred, pa sam od prvog dana bila potpuno opuštena.',
+    text: 'Posle tri tretmana dermapenom koža mi je vidno ujednačenija, a sitni ožiljci od akni skoro da se ne primećuju. Tatjana sve objasni unapred, pa sam od prvog dana bila potpuno opuštena.',
     name: 'Marija M.',
-    tretman: 'Derma pen',
+    tretman: 'Dermapen',
     ocena: 5,
     tone: 'dark',
   },
@@ -77,15 +77,15 @@ export const utisci = [
   },
   {
     id: 10,
-    text: 'Derma pen sam probala na preporuku drugarice i nije mi žao. Tekstura kože je finija, a fine linije oko očiju su se smekšale.',
+    text: 'Dermapen sam probala na preporuku drugarice i nije mi žao. Tekstura kože je finija, a fine linije oko očiju su se smekšale.',
     name: 'Dragana T.',
-    tretman: 'Derma pen',
+    tretman: 'Dermapen',
     ocena: 5,
     tone: 'light',
   },
 ]
 
 // Placeholderi iz dizajna, za vraćanje umesto demo utisaka (bez ocene – zvezdice se tada ne prikazuju):
-// { id: 1, text: '[Utisak klijentkinje: dve do tri rečenice, njenim rečima, o tretmanu i osećaju posle njega.]', name: '[Ime P.]', tretman: 'Derma pen', tone: 'dark' },
+// { id: 1, text: '[Utisak klijentkinje: dve do tri rečenice, njenim rečima, o tretmanu i osećaju posle njega.]', name: '[Ime P.]', tretman: 'Dermapen', tone: 'dark' },
 // { id: 2, text: '[Utisak klijentkinje: dve do tri rečenice, njenim rečima.]', name: '[Ime P.]', tretman: 'Iscrtavanje obrva', tone: 'light' },
 // { id: 3, text: '[Utisak klijentkinje: dve do tri rečenice, njenim rečima.]', name: '[Ime P.]', tretman: 'Kamuflaža', tone: 'dark' },

@@ -1,0 +1,263 @@
+.page {
+  position: fixed;
+  z-index: 60; /* iznad donje navigacije */
+  top: 0;
+  bottom: 0;
+  left: max(0px, calc(50% - var(--max-width) / 2));
+  right: max(0px, calc(50% - var(--max-width) / 2));
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--c-krem);
+}
+
+/* Sadržaj se ne sabija kad je viši od ekrana, nego se skroluje */
+.page > * {
+  flex-shrink: 0;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  background: var(--c-krem);
+}
+
+.back {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 18px 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--c-linija);
+  background: var(--c-kartica);
+  color: var(--c-espresso);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 20px 0;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.lead {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--c-telo);
+}
+
+.facts {
+  margin: 0;
+  padding: 22px 16px 0;
+}
+
+.fact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--c-kartica);
+  border: 1px solid var(--c-linija-kartica);
+}
+
+.fact dt {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--c-prigusen);
+}
+
+.fact dd {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.about {
+  padding: 28px 20px 32px;
+}
+
+.subtitle {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.about p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--c-telo);
+}
+
+.about p + p {
+  margin-top: 12px;
+}
+
+/* Važna napomena (npr. priprema pre tretmana) */
+.note {
+  margin-top: 24px;
+  padding: 18px 16px;
+  border-radius: 20px;
+  background: var(--c-kartica);
+  border: 1px solid var(--c-zlatna);
+}
+
+.note .stepsTitle {
+  margin-top: 0;
+}
+
+.listTitle {
+  margin: 18px 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--c-espresso);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 8px 12px;
+  border-radius: 16px;
+  background: var(--c-kartica);
+  border: 1px solid var(--c-linija-kartica);
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--c-braon);
+}
+
+.stepsTitle {
+  margin: 24px 0 12px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: var(--c-kartica);
+  border: 1px solid var(--c-linija-kartica);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--c-telo);
+}
+
+.stepNum {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--c-pill);
+  color: var(--c-espresso);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.results {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px 16px;
+  background: var(--c-tamna);
+  color: var(--c-svetli-tekst);
+}
+
+.resultsHead {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 4px;
+}
+
+.resultsTitle {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.02;
+}
+
+.resultsHead p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(245, 241, 234, 0.78);
+}
+
+.empty {
+  margin: 0;
+  padding: 36px 20px;
+  border: 1px dashed rgba(255, 252, 247, 0.35);
+  border-radius: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: rgba(245, 241, 234, 0.75);
+}
+
+.actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  padding: 12px 16px calc(16px + env(safe-area-inset-bottom));
+  background: var(--c-tamna);
+}
+
+.cta {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: var(--c-pill);
+  color: var(--c-espresso);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
